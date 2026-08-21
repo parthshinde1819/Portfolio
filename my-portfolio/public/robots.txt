@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parthshinde-portfolio-woad.vercel.app/sitemap.xml
